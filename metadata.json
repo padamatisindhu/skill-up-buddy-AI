@@ -1,0 +1,6 @@
+{
+  "name": "Skill-Up Buddy – Your AI Career Companion",
+  "description": "An AI-powered career companion dashboard helping college students discover suitable careers, follow personalised monthly roadmaps, build projects, and track weekly progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
